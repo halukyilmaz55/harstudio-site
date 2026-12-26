@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 48" role="img" aria-label="har.studio">
+  <g>
+    <rect x="1" y="1" width="20" height="20" rx="5.5" fill="#172A35"/>
+    <circle cx="37" cy="11" r="10" fill="#5BBE8C"/>
+    <rect x="1" y="27" width="20" height="20" rx="5.5" fill="#172A35"/>
+    <rect x="27" y="27" width="20" height="20" rx="5.5" fill="#172A35"/>
+  </g>
+  <g transform="translate(64 6)" fill="none" stroke="#172A35" stroke-width="6.5" stroke-linecap="butt">
+    <path d="M3.25 0V36M3.25 23.5a9.25 9.25 0 0 1 18.5 0V36"/>
+    <circle cx="40.5" cy="26.5" r="8.25"/>
+    <path d="M48.75 15.5V36"/>
+    <path d="M60.25 15V36M60.25 25a9 9 0 0 1 9-9h2.5"/>
+  </g>
+  <circle cx="139.5" cy="38.5" r="4" fill="#5BBE8C"/>
+  <text x="148" y="42" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="25" font-weight="500" letter-spacing="-0.3" fill="#172A35">studio</text>
+</svg>
